@@ -106,9 +106,9 @@
 <!-- ### 📈 Contribution Graph -->
 
 
-<p align="center">
+<!-- <p align="center">
   <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=donaragalstyan&bg_color=00000000&color=E88EAD&line=E88EAD&point=FADADD&area=true&hide_border=true" alt="activity graph" />
-</p>
+</p> -->
 
 ---
 <!-- <p align="center"><i>⭐️ From <a href="https://github.com/donaragalstyan">donaragalstyan</a></i></p> -->
