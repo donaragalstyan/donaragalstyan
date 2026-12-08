@@ -37,7 +37,7 @@
 
 ## About Me
 
-- ☁️ I'm currently building **Sylph**
+- ☁️ I like building mods and custom content for *The Sims 4*
 - 🧸 Interested in AI systems, agents, and applied ML
 - 💻 Previously interned at **Picsart** and **Bramsler**
 - 📼 Studying Computer Science at the **University of Washington**
